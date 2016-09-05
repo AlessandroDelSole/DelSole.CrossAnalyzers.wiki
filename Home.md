@@ -38,3 +38,4 @@ Creates a RelayCommand class from a class declaration for MVVM.
 
 Creates a ViewModel class from a business object, for MVVM.
 
+![](http://community.visual-basic.it/images/community_visual-basic_it/alessandro/184/o_adsCrossAnalyzers.gif)

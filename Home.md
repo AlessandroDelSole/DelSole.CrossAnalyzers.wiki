@@ -26,6 +26,8 @@ Detects and fixes async Sub that are not event handlers changing to Async Task
 
 Implements the INotifyPropertyChanged interface on a class that exposes any properties, providing explicit setters and OnPropertyChanged method invocation. In Visual Basic, the refactoring is available right-clicking a property declaration instead of a class. To be fixed soon.
 
+_Credits: this refactoring has been built using the same-named sample refactoring from the Roslyn Team, but with a different implementation of the interface. See original at: _ [https://github.com/dotnet/roslyn/tree/master/src/Samples](https://github.com/dotnet/roslyn/tree/master/src/Samples)
+
 **Make ViewModelBase class**
 
 Creates a ViewModelBase class from a class declaration for MVVM.
